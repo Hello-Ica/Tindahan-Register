@@ -1,0 +1,3 @@
+<Files "store.db">
+    Require all denied
+</Files>

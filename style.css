@@ -1,0 +1,84 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0 auto;
+  max-width: 900px;
+  padding: 16px;
+  background: #f3f7f4;
+  color: #14261c;
+}
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+button, input, select {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #9bb5a5;
+  border-radius: 6px;
+}
+select {
+  background: #fff;
+}
+button {
+  background: #A390BE;
+  color: #fff;
+  cursor: pointer;
+}
+.items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 8px;
+}
+.items button {
+  width: 100%;
+  height: 100%;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+td {
+  padding: 6px 0;
+  border-bottom: 1px solid #cddbd2;
+}
+.total {
+  font-size: 2rem;
+  font-weight: 700;
+}
+.msg {
+  font-size: 1.3rem;
+  background: rgba(163, 144, 190, 0.5);
+  padding: 12px;
+}
+nav a {
+  display: inline-block;
+  padding: 10px 16px;
+  color: #17603a;
+}
+nav a.active {
+  border-bottom: 3px solid #17603a;
+  font-weight: 700;
+}
+th {
+  text-align: left;
+}
+.scroll {
+  overflow-x: auto;
+}
+td input {
+  max-width: 140px;
+}
+body {
+  font-family: "Fragment Mono", monospace;
+}
+h1,
+h2,
+h3,
+th,
+strong,
+.total,
+nav a.active {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
